@@ -89,3 +89,6 @@
   - ⬜ AUTO SYNC
   - ⬜ コースモード
   - ⬜ 楽曲名・アーティスト名の画像表示
+
+こちらを参考\
+https://github.com/kshootmania/ksm-v2/wiki

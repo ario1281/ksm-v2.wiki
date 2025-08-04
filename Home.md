@@ -92,3 +92,6 @@
 
 こちらを参考\
 https://github.com/kshootmania/ksm-v2/wiki
+
+### memo
+- 譜面停止 (libkson) <br> https://github.com/kshootmania/libkson/blob/7d392ca88d1c93c458e6e8e22c49d69030ed4944/src/io/ksh_io.cpp#L1630-L1650

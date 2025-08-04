@@ -66,7 +66,7 @@
   - ユーザー定義エフェクト
     - ☑ #define_fx/#define_filter
     - ⬜ 途中パラメータ変更
-    - ⬜ プレイ前のスプラッシュ画面
+    - ☑ プレイ前のスプラッシュ画面(※Title, Artist表示のみ)
 - ☑ リザルト画面
 - OPTION画面
   - ☑ 基本設定
@@ -92,8 +92,3 @@
 
 こちらを参考\
 https://github.com/kshootmania/ksm-v2/wiki
-
-### memo
-- 譜面停止 (ksm v1) <br> https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_utils.hsp#L246-L269
-- 揺れエフェクト？(ksm v1) <br> https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_utils.hsp#L554-L564
-- ゲージの種類？(ksm v1) <br> https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_draw_frame.hsp#L1075-L1164

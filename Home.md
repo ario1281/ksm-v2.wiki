@@ -101,3 +101,5 @@ ksm-v1: https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c
 ksm-v1: https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_chart_load.hsp#L814-L816
 - 効果音付きチップFX\
 ksm-v1: https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_chart_load.hsp#L1642-L1650
+- お気に入り追加・削除\
+https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/select.hsp#L1736-L1751

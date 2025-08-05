@@ -94,4 +94,8 @@
 https://github.com/kshootmania/ksm-v2/wiki
 
 ## memo
-- 譜面停止 <br> liblson: https://github.com/kshootmania/libkson/blob/7d392ca88d1c93c458e6e8e22c49d69030ed4944/src/io/ksh_io.cpp#L1630-L1650 <br> ksm-v1: https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_chart_load.hsp#L683-L701
+- 譜面停止\
+liblson: https://github.com/kshootmania/libkson/blob/7d392ca88d1c93c458e6e8e22c49d69030ed4944/src/io/ksh_io.cpp#L1630-L1650 \
+ksm-v1: https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_chart_load.hsp#L683-L701
+- ばねエフェクト\
+ksm-v1: https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_chart_load.hsp#L814-L816

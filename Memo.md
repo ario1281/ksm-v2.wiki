@@ -28,4 +28,6 @@ https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb2
 - コースファイル
 ksm-v1:\
 https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/select.hsp#L2660-L2670 \
+- コースファイル追加\
+ksm-v1:\
 https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/select.hsp#L2972-L3026

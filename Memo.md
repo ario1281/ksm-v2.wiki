@@ -1,7 +1,3 @@
-
-"360 * x" にすれば回転数を描けるのでは？\
-https://github.com/ario1281/ksm-v2/blob/1708b6f79020bf9f6d618d161e569265280fb240/kshootmania/src/music_game/camera/cam_pattern/cam_pattern_spin.cpp#L61
-
 ## 参考資料
 - 譜面停止\
 liblson:\
@@ -35,3 +31,7 @@ https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb2
 - コースファイル追加\
 ksm-v1:\
 https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/select.hsp#L2972-L3026
+
+## 独り言
+"360 * x" にすれば回転数を描けるのでは？\
+https://github.com/ario1281/ksm-v2/blob/1708b6f79020bf9f6d618d161e569265280fb240/kshootmania/src/music_game/camera/cam_pattern/cam_pattern_spin.cpp#L61

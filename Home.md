@@ -99,6 +99,8 @@
 こちらを参考\
 https://github.com/kshootmania/ksm-v2/wiki
 
+
+
 ## 資料
 
 - 譜面停止\
@@ -114,6 +116,10 @@ https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb2
 - 効果音付きチップFX\
 ksm-v1:\
 https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_chart_load.hsp#L1642-L1650
+
+- SwitchAudio\
+ksm-v1:\
+https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_audio_effects.hsp#L185-L213
 
 <details>
 <summary>優先度:低</summary>
@@ -138,6 +144,8 @@ ksm-v1:\
 https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/select.hsp#L2972-L3026
 
 </details>
+
+
 
 ## 独り言
 "360 * x" にすれば回転数を描けるのでは？\

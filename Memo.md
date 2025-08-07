@@ -1,5 +1,5 @@
 
-"360 * x" にすれば回転数を描けるのでは？
+"360 * x" にすれば回転数を描けるのでは？\
 https://github.com/ario1281/ksm-v2/blob/1708b6f79020bf9f6d618d161e569265280fb240/kshootmania/src/music_game/camera/cam_pattern/cam_pattern_spin.cpp#L61
 
 ## 参考資料

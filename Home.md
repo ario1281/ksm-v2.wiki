@@ -118,7 +118,9 @@ ksm-v1:\
 https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_chart_load.hsp#L1642-L1650 \
 ksm-v2:\
 https://github.com/ario1281/ksm-v2/blob/1708b6f79020bf9f6d618d161e569265280fb240/kshootmania/src/music_game/audio/audio_effect_main.cpp#L304-L401 \
-https://github.com/ario1281/ksm-v2/blob/1708b6f79020bf9f6d618d161e569265280fb240/kshootmania/src/music_game/graphics/highway/note/button_note_graphics.cpp#L32-L64
+https://github.com/ario1281/ksm-v2/blob/1708b6f79020bf9f6d618d161e569265280fb240/kshootmania/src/music_game/graphics/highway/note/button_note_graphics.cpp#L32-L64 \
+kson:\
+https://github.com/kshootmania/libkson/blob/7d392ca88d1c93c458e6e8e22c49d69030ed4944/src/io/ksh_io.cpp#L1853-L1860
 
 - SwitchAudio\
 ksm-v1:\

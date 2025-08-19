@@ -158,3 +158,6 @@ https://github.com/ario1281/ksm-v2/blob/1708b6f79020bf9f6d618d161e569265280fb240
 
 ここでレーン関連を描画している _譜面停止はここでできるのでは？_\
 https://github.com/ario1281/ksm-v2/blob/master/kshootmania/src/music_game/graphics/highway/highway_3d_graphics.cpp
+
+最初の1度だけ実行する\
+https://qiita.com/Y0KUDA/items/d77275435fdf20b9a6ac

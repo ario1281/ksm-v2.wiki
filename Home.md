@@ -159,3 +159,5 @@ https://github.com/ario1281/ksm-v2/blob/1708b6f79020bf9f6d618d161e569265280fb240
 
 最初の1度だけ実行する\
 https://qiita.com/Y0KUDA/items/d77275435fdf20b9a6ac
+
+chart数が0の場合も考慮した方がいいのでは？

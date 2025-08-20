@@ -110,6 +110,7 @@ ksm-v1:\
 https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_chart_load.hsp#L683-L701 \
 https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_update.hsp#L27-L31 \
 https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_utils.hsp#L271-L280 \
+https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_utils.hsp#L249-L264 \
 ksm-v2:\
 https://github.com/ario1281/ksm-v2/blob/3697973ce826200d65755ca3c32be165fbcd16cb/kshootmania/src/music_game/scroll/highway_scroll.cpp#L150-L153
 

@@ -159,8 +159,5 @@ https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb2
 "360 * x" にすれば回転数を描けるのでは？\
 https://github.com/ario1281/ksm-v2/blob/1708b6f79020bf9f6d618d161e569265280fb240/kshootmania/src/music_game/camera/cam_pattern/cam_pattern_spin.cpp#L61
 
-ここでレーン関連を描画している _譜面停止はここでできるのでは？_\
-https://github.com/ario1281/ksm-v2/blob/master/kshootmania/src/music_game/graphics/highway/highway_3d_graphics.cpp
-
 最初の1度だけ実行する\
 https://qiita.com/Y0KUDA/items/d77275435fdf20b9a6ac

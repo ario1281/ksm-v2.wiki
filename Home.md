@@ -107,7 +107,9 @@ https://github.com/kshootmania/ksm-v2/wiki
 libkson:\
 https://github.com/kshootmania/libkson/blob/7d392ca88d1c93c458e6e8e22c49d69030ed4944/src/io/ksh_io.cpp#L1630-L1650 \
 ksm-v1:\
-https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_chart_load.hsp#L683-L701
+https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_chart_load.hsp#L683-L701 \
+ksm-v2:\
+https://github.com/ario1281/ksm-v2/blob/3697973ce826200d65755ca3c32be165fbcd16cb/kshootmania/src/music_game/scroll/highway_scroll.cpp
 
 - ばねエフェクト\
 ksm-v1:\

@@ -113,7 +113,8 @@ https://github.com/ario1281/ksm-v2/blob/3697973ce826200d65755ca3c32be165fbcd16cb
 
 - ばねエフェクト\
 ksm-v1:\
-https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_chart_load.hsp#L814-L816
+https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_chart_load.hsp#L814-L816 \
+https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_draw_frame.hsp#L675-L682
 
 - 効果音付きチップFX\
 ksm-v1:\

@@ -163,4 +163,7 @@ https://github.com/ario1281/ksm-v2/blob/1708b6f79020bf9f6d618d161e569265280fb240
 最初の1度だけ実行する\
 https://qiita.com/Y0KUDA/items/d77275435fdf20b9a6ac
 
+正規表現\
+https://qiita.com/yohm/items/7c82693b83d4c055fa7b
+
 chart数が0の場合も考慮した方がいいのでは？

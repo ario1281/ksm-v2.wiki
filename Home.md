@@ -160,6 +160,10 @@ https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb2
 "360 * x" にすれば回転数を描けるのでは？\
 https://github.com/ario1281/ksm-v2/blob/1708b6f79020bf9f6d618d161e569265280fb240/kshootmania/src/music_game/camera/cam_pattern/cam_pattern_spin.cpp#L61
 
+譜面停止\
+"stop"から"scroll_speed:0"に変更されている。\
+https://github.com/kshootmania/ksm-chart-format/blob/master/kson_format.md#beat
+
 最初の1度だけ実行する\
 https://qiita.com/Y0KUDA/items/d77275435fdf20b9a6ac
 

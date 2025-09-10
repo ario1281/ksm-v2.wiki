@@ -107,10 +107,6 @@ https://github.com/kshootmania/ksm-v2/wiki
 ksm-v1:\
 https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/select.hsp#L2672-L2837
 
-- お気に入り追加・削除\
-ksm-v1:\
-https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/select.hsp#L1736-L1751
-
 - All or 通常フォルダ\
 ksm-v1:\
 https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/select.hsp#L2839-L2969
@@ -120,7 +116,7 @@ ksm-v1:\
 https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_draw_frame.hsp#L675-L682
 
 <details>
-<summary>優先度:低</summary>
+<summary>保留</summary>
 
 - 譜面停止\
 libkson:\
@@ -144,6 +140,15 @@ https://github.com/kshootmania/libkson/blob/7d392ca88d1c93c458e6e8e22c49d69030ed
 - SwitchAudio\
 ksm-v1:\
 https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_audio_effects.hsp#L185-L213
+
+</details>
+
+<details>
+<summary>優先度:低</summary>
+
+- お気に入り追加・削除\
+ksm-v1:\
+https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/select.hsp#L1736-L1751
 
 - コースファイル\
 ksm-v1:\

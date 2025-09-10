@@ -103,6 +103,25 @@ https://github.com/kshootmania/ksm-v2/wiki
 
 ## 資料
 
+- お気に入りフォルダ\
+ksm-v1:\
+https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/select.hsp#L2672-L2837
+
+- お気に入り追加・削除\
+ksm-v1:\
+https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/select.hsp#L1736-L1751
+
+- All or 通常フォルダ\
+ksm-v1:\
+https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/select.hsp#L2839-L2969
+
+- ばねエフェクト\
+ksm-v1:\
+https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_draw_frame.hsp#L675-L682
+
+<details>
+<summary>優先度:低</summary>
+
 - 譜面停止\
 libkson:\
 https://github.com/kshootmania/libkson/blob/7d392ca88d1c93c458e6e8e22c49d69030ed4944/src/io/ksh_io.cpp#L1630-L1650 \
@@ -113,10 +132,6 @@ https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb2
 https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_utils.hsp#L249-L264 \
 ksm-v2:\
 https://github.com/ario1281/ksm-v2/blob/3697973ce826200d65755ca3c32be165fbcd16cb/kshootmania/src/music_game/scroll/highway_scroll.cpp#L150-L153
-
-- ばねエフェクト\
-ksm-v1:\
-https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_draw_frame.hsp#L675-L682
 
 - 効果音付きチップFX\
 ksm-v1:\
@@ -130,24 +145,10 @@ https://github.com/kshootmania/libkson/blob/7d392ca88d1c93c458e6e8e22c49d69030ed
 ksm-v1:\
 https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/play/play_audio_effects.hsp#L185-L213
 
-<details>
-<summary>優先度:低</summary>
-
-- お気に入りフォルダ\
+- コースファイル\
 ksm-v1:\
-https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/select.hsp#L2672-L2837
+https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/select.hsp#L2660-L2670
 
-- お気に入り追加・削除\
-ksm-v1:\
-https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/select.hsp#L1736-L1751
-
-- All or 通常フォルダ\
-ksm-v1:\
-https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/select.hsp#L2839-L2969
-
-- コースファイル
-ksm-v1:\
-https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/select.hsp#L2660-L2670 \
 - コースファイル追加\
 ksm-v1:\
 https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/select.hsp#L2972-L3026

@@ -177,6 +177,6 @@ https://qiita.com/Y0KUDA/items/d77275435fdf20b9a6ac
 正規表現\
 https://qiita.com/yohm/items/7c82693b83d4c055fa7b
 
-セレクト画面でバグを発見
+**※※ セレクト画面でバグを発見 ※※**
 
 chart数が0の場合も考慮した方がいいのでは？

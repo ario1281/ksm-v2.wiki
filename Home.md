@@ -6,6 +6,7 @@ https://github.com/kshootmania/ksm-v2/wiki
 
 - effectについて\
 https://github.com/ario1281/ksm-v2/blob/cac2d5a95913d2424637417f3bb74a54a2ee84a1/ksmaudio/src/stream.cpp#L66 \
+https://github.com/ario1281/ksm-v2/blob/cac2d5a95913d2424637417f3bb74a54a2ee84a1/ksmaudio/src/stream.cpp#L137
 
 - お気に入りフォルダ\
 ksm-v1:\

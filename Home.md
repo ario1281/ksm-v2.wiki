@@ -34,3 +34,9 @@ https://github.com/kshootmania/ksm-chart-format/blob/master/kson_format.md#camer
 
 音源を引き延ばす方法\
 WSOLA（Waveform Similarity Overlap-Add）
+
+- `overlap`：This effect changes in speed.
+  - speed (length, default:1.5)
+    - Music play speed
+  - mix (rate, default:0%>100%)
+    - Blending ratio of the original audio and the effect audio

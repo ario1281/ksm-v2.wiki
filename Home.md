@@ -32,4 +32,5 @@ chart数が0の場合も考慮した方がいいのでは？
 https://github.com/ario1281/ksm-v2/blob/1708b6f79020bf9f6d618d161e569265280fb240/kshootmania/src/music_game/camera/cam_pattern/cam_pattern_spin.cpp#L61 \
 https://github.com/kshootmania/ksm-chart-format/blob/master/kson_format.md#cameracampatternlaserslam_event
 
+音源を引き延ばす方法\
 WSOLA（Waveform Similarity Overlap-Add）

@@ -40,3 +40,21 @@ WSOLA（Waveform Similarity Overlap-Add）
     - Sound play speed
   - `mix` (rate, default:0%>100%)
     - Blending ratio of the original audio and the effect audio
+
+#### `camera.cam.pattern.laser.slam_event.spin[]`
+
+```
+array CamPatternInvokeSpin {
+    [0]: uint  // y: pulse number
+    [1]: int   // direction: laser slam direction, -1 (left) or 1 (right)
+    [2]: uint  // length: spin duration
+    [3]: CamPatternInvokeSpinValue? // v: value
+}
+```
+
+##### `camera.cam.pattern.laser.slam_event.spin[][1]` (OPTIONAL SUPPORT)
+```
+dictionary CamPatternInvokeSwingValue {
+    count: uint = 1   // count of spin
+}
+```

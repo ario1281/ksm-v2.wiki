@@ -38,7 +38,7 @@ WSOLA（Waveform Similarity Overlap-Add）
 
 
 - `overlap`：This effect changes in speed.
-  - `sound_speed` (length, default:1.5)
+  - `time_scale` (length, default:1.5)
     - Sound play speed
   - `mix` (rate, default:0%>100%)
     - Blending ratio of the original audio and the effect audio

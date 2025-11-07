@@ -26,6 +26,10 @@ https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb2
 </details>
 
 ## 独り言
+
+git\
+https://henry-lee.hatenablog.com/entry/2025/07/06/092450
+
 chart数が0の場合も考慮した方がいいのでは？
 
 "360 * x" にすれば回転数を描けるのでは？\

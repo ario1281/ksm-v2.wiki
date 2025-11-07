@@ -58,7 +58,7 @@ array CamPatternInvokeSpin {
 
 ##### `camera.cam.pattern.laser.slam_event.spin[][1]` (OPTIONAL SUPPORT)
 ```
-dictionary CamPatternInvokeSwingValue {
+dictionary CamPatternInvokeSpinValue {
     count: uint = 1   // count of spin
 }
 ```

@@ -66,3 +66,4 @@ dictionary CamPatternInvokeSpinValue {
     count: uint = 1   // count of spin
 }
 ```
+※BPMが変わるときやstopが入るときの挙動が気になる

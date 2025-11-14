@@ -10,6 +10,8 @@ https://github.com/ario1281/ksm-v2/blob/cac2d5a95913d2424637417f3bb74a54a2ee84a1
 
 - Gamepad Tester\
 https://hardwaretester.com/gamepad
+- hidapi\
+https://github.com/libusb/hidapi
 
 - お気に入りフォルダ\
 ksm-v1:\

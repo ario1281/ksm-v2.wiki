@@ -8,10 +8,17 @@ https://github.com/kshootmania/ksm-v2/wiki
 https://github.com/ario1281/ksm-v2/blob/cac2d5a95913d2424637417f3bb74a54a2ee84a1/ksmaudio/src/stream.cpp#L66 \
 https://github.com/ario1281/ksm-v2/blob/cac2d5a95913d2424637417f3bb74a54a2ee84a1/ksmaudio/src/stream.cpp#L137
 
-- Gamepad Tester\
-https://hardwaretester.com/gamepad
-- hidapi\
-https://github.com/libusb/hidapi
+- SDVXコントローラー
+  - Gamepad Tester\
+    https://hardwaretester.com/gamepad
+  - hidapi\
+    https://github.com/libusb/hidapi
+
+- Twitter(現:X)への投稿
+  - cprlib\
+    https://github.com/libcpr/cpr
+  - libcurl\
+    https://curl.se/libcurl/
 
 - お気に入りフォルダ\
 ksm-v1:\

@@ -38,6 +38,12 @@ https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb2
 </details>
 
 ## KSON Format 修正案 (暫定)
+
+  音源の伸縮を可能とするeffectの追加\
+  某ツマミゲーの"隠しコマンド"
+
+  まだ未テストの為、用確認
+
 - `overlap`：This effect changes in speed.
   - `time_scale` (length, default:1.5)
     - Sound play speed
@@ -47,6 +53,9 @@ https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb2
 ----
 
 - camera.cam.pattern.laser.slam_event.spin[] 修正案\
+  spinにもCamPatternInvokeがあってもいいと思う。(主に回転数)\
+  half_spinにもあっていいと思うが何に使えるか用相談
+
 https://github.com/kshootmania/ksm-chart-format/blob/master/kson_format.md#cameracampatternlaserslam_eventspincameracampatternlaserslam_eventhalf_spin
 
 #### `camera.cam.pattern.laser.slam_event.spin[]`

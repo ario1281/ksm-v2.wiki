@@ -37,7 +37,7 @@ https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb2
 
 </details>
 
-## KSON Format 修正案 (暫定)
+## KSON Format 追加/修正案 (暫定)
 
   音源の伸縮を可能とするeffectの追加\
   某ツマミゲーの"隠しコマンド"

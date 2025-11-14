@@ -46,6 +46,9 @@ https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb2
 
 ----
 
+- camera.cam.pattern.laser.slam_event.spin[] 修正案\
+https://github.com/kshootmania/ksm-chart-format/blob/master/kson_format.md#cameracampatternlaserslam_eventspincameracampatternlaserslam_eventhalf_spin
+
 #### `camera.cam.pattern.laser.slam_event.spin[]`
 
 ```
@@ -54,6 +57,16 @@ array CamPatternInvokeSpin {
     [1]: int   // direction: laser slam direction, -1 (left) or 1 (right)
     [2]: uint  // length: spin duration
     [3]: CamPatternInvokeSpinValue? // v: value
+}
+```
+
+#### `camera.cam.pattern.laser.slam_event.half_spin[]`
+
+```
+array CamPatternInvokeSpin {
+    [0]: uint  // y: pulse number
+    [1]: int   // direction: laser slam direction, -1 (left) or 1 (right)
+    [2]: uint  // length: spin duration
 }
 ```
 

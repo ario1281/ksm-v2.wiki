@@ -52,7 +52,7 @@ https://github.com/kshootmania/ksm-chart-format/blob/master/kson_format.md#camer
 WSOLA（Waveform Similarity Overlap-Add）
 
 
-
+## format info
 - `overlap`：This effect changes in speed.
   - `time_scale` (length, default:1.5)
     - Sound play speed

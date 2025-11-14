@@ -37,22 +37,7 @@ https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb2
 
 </details>
 
-## 独り言
-
-git\
-https://henry-lee.hatenablog.com/entry/2025/07/06/092450
-
-chart数が0の場合も考慮した方がいいのでは？
-
-"360 * x" にすれば回転数を描けるのでは？\
-https://github.com/ario1281/ksm-v2/blob/1708b6f79020bf9f6d618d161e569265280fb240/kshootmania/src/music_game/camera/cam_pattern/cam_pattern_spin.cpp#L61 \
-https://github.com/kshootmania/ksm-chart-format/blob/master/kson_format.md#cameracampatternlaserslam_event
-
-音源を引き延ばす方法\
-WSOLA（Waveform Similarity Overlap-Add）
-
-
-## format info
+## KSON Format 修正案 (暫定)
 - `overlap`：This effect changes in speed.
   - `time_scale` (length, default:1.5)
     - Sound play speed
@@ -79,3 +64,17 @@ dictionary CamPatternInvokeSpinValue {
 }
 ```
 ※BPMが変わるときやstopが入るときの挙動が気になる
+
+## 独り言
+
+git\
+https://henry-lee.hatenablog.com/entry/2025/07/06/092450
+
+chart数が0の場合も考慮した方がいいのでは？
+
+"360 * x" にすれば回転数を描けるのでは？\
+https://github.com/ario1281/ksm-v2/blob/1708b6f79020bf9f6d618d161e569265280fb240/kshootmania/src/music_game/camera/cam_pattern/cam_pattern_spin.cpp#L61 \
+https://github.com/kshootmania/ksm-chart-format/blob/master/kson_format.md#cameracampatternlaserslam_event
+
+音源を引き延ばす方法\
+WSOLA（Waveform Similarity Overlap-Add）

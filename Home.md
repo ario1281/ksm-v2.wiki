@@ -20,6 +20,8 @@ https://github.com/ario1281/ksm-v2/blob/cac2d5a95913d2424637417f3bb74a54a2ee84a1
   - libcurl\
     https://curl.se/libcurl/
 
+開発者に投げたほうがいい
+
 - お気に入りフォルダ\
 ksm-v1:\
 https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/select.hsp#L2672-L2837

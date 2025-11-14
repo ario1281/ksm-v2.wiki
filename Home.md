@@ -39,6 +39,8 @@ https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb2
 
 ## KSON Format 追加/修正案 (暫定)
 
+- overlap(stretch_scale)
+
   音源の伸縮を可能とするeffectの追加\
   某ツマミゲーの"隠しコマンド"
 
@@ -52,9 +54,12 @@ https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb2
 
 ----
 
-- camera.cam.pattern.laser.slam_event.spin[] 修正案\
+- camera.cam.pattern.laser.slam_event.spin[] 修正案
+
   spinにもCamPatternInvokeがあってもいいと思う。(主に回転数)\
   half_spinにもあっていいと思うが何に使えるか用相談
+
+  ※BPMが変わるときやstopが入るときの挙動が気になる
 
 https://github.com/kshootmania/ksm-chart-format/blob/master/kson_format.md#cameracampatternlaserslam_eventspincameracampatternlaserslam_eventhalf_spin
 
@@ -85,7 +90,6 @@ dictionary CamPatternInvokeSpinValue {
     count: uint = 1   // count of spin
 }
 ```
-※BPMが変わるときやstopが入るときの挙動が気になる
 
 ## 独り言
 

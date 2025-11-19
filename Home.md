@@ -26,6 +26,8 @@ https://github.com/ario1281/ksm-v2/blob/082c7fdb8f11006c2b90eb43f3ecae075c52daf9
 
 開発者に投げたほうがいい
 
+- stop\
+https://github.com/kshootmania/libkson/blob/f652f488da0d58b130cf6e4cb98a3d2a4a915700/src/Util/GraphUtils.cpp#L46
 
 ## KSON Format 追加/修正案 (暫定)
 

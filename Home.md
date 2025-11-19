@@ -9,7 +9,9 @@ https://github.com/ario1281/ksm-v2/blob/cac2d5a95913d2424637417f3bb74a54a2ee84a1
 https://github.com/ario1281/ksm-v2/blob/cac2d5a95913d2424637417f3bb74a54a2ee84a1/ksmaudio/src/stream.cpp#L137
 
 - 高BPMの場合\
-https://github.com/ario1281/ksm-v2/blob/082c7fdb8f11006c2b90eb43f3ecae075c52daf9/kshootmania/src/MusicGame/Graphics/Highway/Note/LaserNoteGraphics.cpp#L69
+https://github.com/ario1281/ksm-v2/blob/082c7fdb8f11006c2b90eb43f3ecae075c52daf9/kshootmania/src/MusicGame/Graphics/Highway/Note/LaserNoteGraphics.cpp#L69 \
+https://github.com/ario1281/ksm-v2/blob/082c7fdb8f11006c2b90eb43f3ecae075c52daf9/kshootmania/src/MusicGame/Graphics/Highway/Note/LaserNoteGraphics.cpp#L78
+
 - SDVXコントローラー
   - Gamepad Tester\
     https://hardwaretester.com/gamepad

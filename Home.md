@@ -8,6 +8,8 @@ https://github.com/kshootmania/ksm-v2/wiki
 https://github.com/ario1281/ksm-v2/blob/cac2d5a95913d2424637417f3bb74a54a2ee84a1/ksmaudio/src/stream.cpp#L66 \
 https://github.com/ario1281/ksm-v2/blob/cac2d5a95913d2424637417f3bb74a54a2ee84a1/ksmaudio/src/stream.cpp#L137
 
+- 高BPMの場合\
+https://github.com/ario1281/ksm-v2/blob/082c7fdb8f11006c2b90eb43f3ecae075c52daf9/kshootmania/src/MusicGame/Graphics/Highway/Note/LaserNoteGraphics.cpp#L69
 - SDVXコントローラー
   - Gamepad Tester\
     https://hardwaretester.com/gamepad
@@ -22,22 +24,6 @@ https://github.com/ario1281/ksm-v2/blob/cac2d5a95913d2424637417f3bb74a54a2ee84a1
 
 開発者に投げたほうがいい
 
-- お気に入りフォルダ\
-ksm-v1:\
-https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/select.hsp#L2672-L2837
-
-<details>
-<summary>優先度:低</summary>
-
-- コースファイル\
-ksm-v1:\
-https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/select.hsp#L2660-L2670
-
-- コースファイル追加\
-ksm-v1:\
-https://github.com/kshootmania/ksm-v1/blob/ea05374a3ece796612b29d927cb3c6f5aabb266e/src/scene/select.hsp#L2972-L3026
-
-</details>
 
 ## KSON Format 追加/修正案 (暫定)
 

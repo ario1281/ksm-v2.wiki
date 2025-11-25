@@ -20,7 +20,8 @@ https://github.com/kshootmania/ksm-v2/blob/082c7fdb8f11006c2b90eb43f3ecae075c52d
 https://github.com/kshootmania/ksm-v2/blob/082c7fdb8f11006c2b90eb43f3ecae075c52daf9/kshootmania/src/Scenes/Play/PlayScene.cpp#L69-L70
 
 - 色加算\
-https://massie0414.com/index.php/opensiv3d/11767/
+https://massie0414.com/index.php/opensiv3d/11767/ \
+https://github.com/ario1281/ksm-v2/blob/c2d9f706aa00993adf3a96e8edd3b7257bf281df/kshootmania/src/MusicGame/Graphics/Highway/Note/LaserNoteGraphics.cpp#L320-L332
 
 - SDVXコントローラー
   - Gamepad Tester\

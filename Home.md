@@ -19,6 +19,9 @@ https://github.com/kshootmania/ksm-v2/blob/082c7fdb8f11006c2b90eb43f3ecae075c52d
 https://github.com/kshootmania/ksm-v2/blob/082c7fdb8f11006c2b90eb43f3ecae075c52daf9/kshootmania/src/Scenes/PlayPrepare/PlayPrepareScene.cpp#L56 \
 https://github.com/kshootmania/ksm-v2/blob/082c7fdb8f11006c2b90eb43f3ecae075c52daf9/kshootmania/src/Scenes/Play/PlayScene.cpp#L69-L70
 
+- 色加算\
+https://massie0414.com/index.php/opensiv3d/11767/
+
 - SDVXコントローラー
   - Gamepad Tester\
     https://hardwaretester.com/gamepad

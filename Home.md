@@ -23,6 +23,9 @@ https://github.com/kshootmania/ksm-v2/blob/082c7fdb8f11006c2b90eb43f3ecae075c52d
 https://massie0414.com/index.php/opensiv3d/11767/ \
 https://github.com/ario1281/ksm-v2/blob/c2d9f706aa00993adf3a96e8edd3b7257bf281df/kshootmania/src/MusicGame/Graphics/Highway/Note/LaserNoteGraphics.cpp#L320-L332
 
+<details>
+<summary>開発者に投げたほうがいい</summary>
+
 - SDVXコントローラー
   - Gamepad Tester\
     https://hardwaretester.com/gamepad
@@ -35,11 +38,7 @@ https://github.com/ario1281/ksm-v2/blob/c2d9f706aa00993adf3a96e8edd3b7257bf281df
   - libcurl\
     https://curl.se/libcurl/
 
-開発者に投げたほうがいい
-
-- stop\
-https://github.com/ario1281/ksm-v2/blob/082c7fdb8f11006c2b90eb43f3ecae075c52daf9/kshootmania/src/MusicGame/GameMain.cpp#L55 \
-https://github.com/kshootmania/libkson/blob/f652f488da0d58b130cf6e4cb98a3d2a4a915700/src/Util/GraphUtils.cpp#L46
+</details>
 
 ## KSON Format 追加/修正案 (暫定)
 

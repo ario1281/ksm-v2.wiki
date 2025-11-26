@@ -4,15 +4,19 @@ https://github.com/kshootmania/ksm-v2/wiki
 
 ## 資料
 
-https://note.com/re_birth_ai/n/nf5d5b08793e7
+- spinの回転数
+
+  "360 * x" にすれば回転数を描けるのでは？\
+  https://github.com/ario1281/ksm-v2/blob/1708b6f79020bf9f6d618d161e569265280fb240/kshootmania/src/music_game/camera/cam_pattern/cam_pattern_spin.cpp#L61 \
+  https://github.com/kshootmania/ksm-chart-format/blob/master/kson_format.md#cameracampatternlaserslam_event
 
 - effectについて\
-https://github.com/ario1281/ksm-v2/blob/cac2d5a95913d2424637417f3bb74a54a2ee84a1/ksmaudio/src/stream.cpp#L66 \
-https://github.com/ario1281/ksm-v2/blob/cac2d5a95913d2424637417f3bb74a54a2ee84a1/ksmaudio/src/stream.cpp#L137
+  https://github.com/ario1281/ksm-v2/blob/cac2d5a95913d2424637417f3bb74a54a2ee84a1/ksmaudio/src/stream.cpp#L66 \
+  https://github.com/ario1281/ksm-v2/blob/cac2d5a95913d2424637417f3bb74a54a2ee84a1/ksmaudio/src/stream.cpp#L137
 
 - 高BPMの場合\
-https://github.com/ario1281/ksm-v2/blob/082c7fdb8f11006c2b90eb43f3ecae075c52daf9/kshootmania/src/MusicGame/Graphics/Highway/Note/LaserNoteGraphics.cpp#L69 \
-https://github.com/ario1281/ksm-v2/blob/082c7fdb8f11006c2b90eb43f3ecae075c52daf9/kshootmania/src/MusicGame/Graphics/Highway/Note/LaserNoteGraphics.cpp#L78
+  https://github.com/ario1281/ksm-v2/blob/082c7fdb8f11006c2b90eb43f3ecae075c52daf9/kshootmania/src/MusicGame/Graphics/Highway/Note/LaserNoteGraphics.cpp#L69 \
+  https://github.com/ario1281/ksm-v2/blob/082c7fdb8f11006c2b90eb43f3ecae075c52daf9/kshootmania/src/MusicGame/Graphics/Highway/Note/LaserNoteGraphics.cpp#L78
 
 - ハイスピ部分\
 https://github.com/kshootmania/ksm-v2/blob/082c7fdb8f11006c2b90eb43f3ecae075c52daf9/kshootmania/src/Ini/ConfigIni.cpp#L319 \
@@ -96,14 +100,13 @@ dictionary CamPatternInvokeSpinValue {
 
 ## 独り言
 
-git\
-https://henry-lee.hatenablog.com/entry/2025/07/06/092450
+- git\
+  https://henry-lee.hatenablog.com/entry/2025/07/06/092450
 
-chart数が0の場合も考慮した方がいいのでは？
+- chat\
+  https://note.com/re_birth_ai/n/nf5d5b08793e7
 
-"360 * x" にすれば回転数を描けるのでは？\
-https://github.com/ario1281/ksm-v2/blob/1708b6f79020bf9f6d618d161e569265280fb240/kshootmania/src/music_game/camera/cam_pattern/cam_pattern_spin.cpp#L61 \
-https://github.com/kshootmania/ksm-chart-format/blob/master/kson_format.md#cameracampatternlaserslam_event
+  chart数が0の場合も考慮した方がいいのでは？
 
-音源を引き延ばす方法\
-WSOLA（Waveform Similarity Overlap-Add）
+- 音源を引き延ばす方法\
+  WSOLA（Waveform Similarity Overlap-Add）

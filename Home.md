@@ -14,9 +14,11 @@ https://github.com/kshootmania/ksm-v2/wiki
   https://github.com/ario1281/ksm-v2/blob/cac2d5a95913d2424637417f3bb74a54a2ee84a1/ksmaudio/src/stream.cpp#L66 \
   https://github.com/ario1281/ksm-v2/blob/cac2d5a95913d2424637417f3bb74a54a2ee84a1/ksmaudio/src/stream.cpp#L137
 
-- 高BPMの場合\
+- 高BPMの場合の直角\
   https://github.com/ario1281/ksm-v2/blob/082c7fdb8f11006c2b90eb43f3ecae075c52daf9/kshootmania/src/MusicGame/Graphics/Highway/Note/LaserNoteGraphics.cpp#L69 \
   https://github.com/ario1281/ksm-v2/blob/082c7fdb8f11006c2b90eb43f3ecae075c52daf9/kshootmania/src/MusicGame/Graphics/Highway/Note/LaserNoteGraphics.cpp#L78
+
+  ※懸念として、高BPM(ex:BPM999)の16分だと直角が見づらくなる(見た目が32分になって重なってしまうのではないか？)
 
 - ハイスピ部分\
 https://github.com/kshootmania/ksm-v2/blob/082c7fdb8f11006c2b90eb43f3ecae075c52daf9/kshootmania/src/Ini/ConfigIni.cpp#L319 \

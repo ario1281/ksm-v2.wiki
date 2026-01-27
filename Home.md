@@ -29,14 +29,11 @@ https://github.com/kshootmania/ksm-v2/blob/082c7fdb8f11006c2b90eb43f3ecae075c52d
 https://massie0414.com/index.php/opensiv3d/11767/ \
 https://github.com/ario1281/ksm-v2/blob/c2d9f706aa00993adf3a96e8edd3b7257bf281df/kshootmania/src/MusicGame/Graphics/Highway/Note/LaserNoteGraphics.cpp#L320-L332
 
+- [issue#85](https://github.com/kshootmania/ksm-v2/issues/85) \
+https://github.com/kshootmania/ksm-v2/blob/40c9cb71ea2485666cf05637c73157c188635060/kshootmania/src/Scenes/Select/SelectScene.cpp#L146C19-L146C40
+
 <details>
 <summary>開発者に投げたほうがいい</summary>
-
-- SDVXコントローラー
-  - Gamepad Tester\
-    https://hardwaretester.com/gamepad
-  - hidapi\
-    https://github.com/libusb/hidapi
 
 - Twitter(現:X)への投稿
   - cprlib\

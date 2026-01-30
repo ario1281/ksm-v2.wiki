@@ -32,6 +32,9 @@ https://github.com/ario1281/ksm-v2/blob/c2d9f706aa00993adf3a96e8edd3b7257bf281df
 - [issue#85](https://github.com/kshootmania/ksm-v2/issues/85) \
 https://github.com/ario1281/ksm-v2/blob/2ede58897e766e955dc228edccfb266d865a4a2e/kshootmania/src/Scenes/Select/SelectScene.cpp#L164-L174
 
+- \
+https://github.com/kshootmania/ksm-v2/blob/40c9cb71ea2485666cf05637c73157c188635060/kshootmania/src/MusicGame/Graphics/GraphicsMain.cpp#L149
+
 <details>
 <summary>開発者に投げたほうがいい</summary>
 

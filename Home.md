@@ -30,7 +30,7 @@ https://massie0414.com/index.php/opensiv3d/11767/ \
 https://github.com/ario1281/ksm-v2/blob/c2d9f706aa00993adf3a96e8edd3b7257bf281df/kshootmania/src/MusicGame/Graphics/Highway/Note/LaserNoteGraphics.cpp#L320-L332
 
 - [issue#85](https://github.com/kshootmania/ksm-v2/issues/85) \
-https://github.com/ario1281/ksm-v2/blob/master/kshootmania/src/Scenes/Select/MenuItem/SelectMenuSongItem.cpp
+https://github.com/ario1281/ksm-v2/blob/master/kshootmania/src/Scenes/Select/SelectDifficultyMenu.cpp#L59-L82
 
 - \
 https://github.com/kshootmania/ksm-v2/blob/40c9cb71ea2485666cf05637c73157c188635060/kshootmania/src/MusicGame/Graphics/GraphicsMain.cpp#L149

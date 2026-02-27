@@ -106,7 +106,8 @@ dictionary CamPatternInvokeSpinValue {
   https://henry-lee.hatenablog.com/entry/2025/07/06/092450
 
 - chat\
-  https://note.com/re_birth_ai/n/nf5d5b08793e7
+  https://note.com/re_birth_ai/n/nf5d5b08793e7 \
+  https://qiita.com/k_nabe/items/1ebd799e788f9af986c0
 
   chart数が0の場合も考慮した方がいいのでは？
 

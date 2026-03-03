@@ -4,22 +4,24 @@ https://github.com/kshootmania/ksm-v2/wiki
 
 ## 資料
 
-- spinの回転数
+- [x] spinの回転数
 
   "360 * x" にすれば回転数を描けるのでは？\
   https://github.com/ario1281/ksm-v2/blob/1708b6f79020bf9f6d618d161e569265280fb240/kshootmania/src/music_game/camera/cam_pattern/cam_pattern_spin.cpp#L61 \
   https://github.com/kshootmania/ksm-chart-format/blob/master/kson_format.md#cameracampatternlaserslam_event
 
-- effectについて\
+- [ ] effectについて\
   https://github.com/ario1281/ksm-v2/blob/cac2d5a95913d2424637417f3bb74a54a2ee84a1/ksmaudio/src/stream.cpp#L66 \
   https://github.com/ario1281/ksm-v2/blob/cac2d5a95913d2424637417f3bb74a54a2ee84a1/ksmaudio/src/stream.cpp#L137
 
-- 高BPMの場合の直角\
+- [ ] 高BPMの場合の直角\
   https://github.com/ario1281/ksm-v2/blob/082c7fdb8f11006c2b90eb43f3ecae075c52daf9/kshootmania/src/MusicGame/Graphics/Highway/Note/LaserNoteGraphics.cpp#L69 \
   https://github.com/ario1281/ksm-v2/blob/082c7fdb8f11006c2b90eb43f3ecae075c52daf9/kshootmania/src/MusicGame/Graphics/Highway/Note/LaserNoteGraphics.cpp#L78
 
   ※懸念として、高BPM(ex:BPM999)の16分だと直角が見づらくなる(見た目が32分になって重なってしまうのではないか？)
 
+- [ ] モノクロ反転\
+  https://github.com/kshootmania/ksm-v2/blob/a5c4732c34f6b47809bbc253ed6d0dffdee33840/kshootmania/src/MusicGame/Graphics/Highway/Highway3DGraphics.cpp#L117
 
 ## KSON Format 追加/修正案 (暫定)
 
